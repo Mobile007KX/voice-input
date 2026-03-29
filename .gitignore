@@ -1,0 +1,6 @@
+.build/
+VoiceInput.app/
+.DS_Store
+*.o
+*.swp
+/tmp/
